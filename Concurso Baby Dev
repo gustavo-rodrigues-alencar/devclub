@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="desafio2.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Desafio2 CSS</title>
+  </head>
+
+  <header>
+    <a href="#" class="text-header"> Home</a>
+    <a href="#" class="text-header"> Work</a>
+    <a href="#" class="text-header">About</a>
+    <a href="#" class="text-header">Contact</a>
+  </header>
+
+
+  <body>
+    <div>
+    <h1>Easy Shopping Via Mobile</h1>
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec lorem
+      justo, sollicitudin vel ultricies sed, eleifend nec metus. Etiam vitae
+      pellentesque dolor. </p>
+      </div>
+
+      <div>
+      <button> Get Started </button>
+      </div>
+
+      <div>
+      <img src="img/Illustration-3-3.png" alt="imgn ">
+      </div>
+
+      <div class="quadrado">
+
+      </div>
+    </body>
+</html>
+
+CSS pt1
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    z-index: 0;
+}
+
+header{
+
+    margin-left: 960px;
+    z-index: 1; /* fica acima */
+}
+
+.text-header{
+
+    color: #5D5D7D;
+    margin-left: 30px;
+    font-family: "Oswald", sans-serif;  
+}
+
+
+
+h1{
+
+    display: inline-block;
+    font-family: "Oswald", sans-serif;
+    color: #5D5D7D;
+    font-style: normal;
+    font-weight: 400;
+    margin-top: 250px;
+    margin-left: 50px;
+    width: 260px;
+    font-size: 40px;
+    z-index: 1; /* fica acima */
+}
+
+p{
+
+    width: 300px;
+    color:#5D5D7D;
+    font-family: "Oswald", sans-serif;
+    margin-left: 50px;
+    font-weight: 400px ;
+    z-index: 1; /* fica acima */
+}
+
+a:nth-child(2){
+
+    color: #9797d8;
+}
+
+button{
+
+    font-weight: 400;
+    margin-top: 20px;
+    margin-left: 50px;
+    background-color: #9499EA;
+    border-radius: 15px;
+    width: 130px;
+    height: 30px;
+    font-family: "Oswald", sans-serif;
+    color: white;
+    border: none ;
+}
+
+img{
+    display: inline-block;
+    width: 300px;
+    height: 370px;
+    margin-left: 760px;
+    margin-top: -350px;
+}
+
+.quadrado{
+
+    background-color: #b1b1ff;
+    width: 500px;
+    height: 700px;
+    margin-top: -638px;
+    margin-left: 851px;
+    z-index: -1;
+    position: absolute;
+
+CSS pt2
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+header{
+
+    font-size: 14px;
+    font-family: "Poppins", sans-serif;
+    color: #17233D;
+    font-weight: 400px;
+    margin-top: 30px;
+    margin-left: 50px;
+    cursor: pointer;
+    
+}
+
+.button{
+
+    background-color: #6FBF44;
+    width: 70px;
+    height: 30px;
+    font-family: "Poppins", sans-serif ;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.header-itens{
+
+    margin-right: 30px;
+
+}
+
+.segunda-parte{
+
+    vertical-align: middle;
+    display: inline-block;
+
+
+}
+.image{
+
+    display: inline-block;
+    margin-left: 70px;
+    margin-top: 100px;
+    width: 495px;
+    height: 400px;
+}
+
+.h1{
+    vertical-align: middle;
+    margin-left: 100px;
+    display: inline-block;
+    font-family: "Poppins", sans-serif ;
+    font-weight: 700px;
+    color: #161A49;
+}
+
+p{
+
+    font-family: "Poppins", sans-serif;
+    margin-left: 10px;
+    font-weight: 400px;
+    margin-left: 670px; 
+    margin-top: -180px;
+    color: #4B505A;
+
+
+}
+
+.button2{
+
+    background: none;
+    font-weight: 500px;
+    font-family: "Poppins", sans-serif;
+    color: #6FBF44;
+    border: none;
+    background-color: none;
+    margin-left: 670px; 
+    margin-top: 100px;
+    cursor: pointer;
+}
+
+
+
+}
